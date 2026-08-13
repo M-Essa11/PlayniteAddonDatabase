@@ -1,0 +1,12 @@
+AddonId: 'Steam Alike_c585c8f0-8fac-44e5-bdaa-23d8a6f90ef1'
+Type: ThemeFullscreen
+Name: 'Steam Alike'
+Author: 'Muhammad Essa'
+ShortDescription: 'A controller-focused horizontal Fullscreen theme for Playnite.'
+Description: 'A compact Fullscreen theme featuring a single horizontal game row, background, and a compact action bar.'
+InstallerManifestUrl: https://raw.githubusercontent.com/M-Essa11/steam-alike-playnite/main/installer.yaml
+SourceUrl: https://github.com/M-Essa11/steam-alike-playnite
+Tags: ['Fullscreen', 'Controller', 'Horizontal']
+Screenshots:
+  - Thumbnail: https://raw.githubusercontent.com/M-Essa11/steam-alike-playnite/main/docs/screenshot.png
+    Image: https://raw.githubusercontent.com/M-Essa11/steam-alike-playnite/main/docs/screenshot.png
